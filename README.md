@@ -1,6 +1,6 @@
 🇲🇾 SANZXPLOIT 
 
-<div align="center"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=30&duration=1500&pause=500&color=00FF41&center=true&vCenter=true&width=650&lines=%E2%98%A0%EF%B8%8FSANZXPLOIT+SYSTEM;ROOT+ACCESS+GRANTED;WELCOME+TO+MY+CYBER+WORLD;SANHACKER+IS+ONLINE..." /><img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:003300,100:00FF41&height=180&section=header&text=SANZXPLOIT&fontSize=55&fontColor=00FF41&animation=twinkling&fontAlignY=35"/><img src="https://readme-typing-svg.herokuapp.com?font=Courier+New&size=17&duration=1200&pause=400&color=00FF41&center=true&width=600&lines=%5B+SYSTEM+INITIALIZING...+%5D;%5B+FIREWALL+ACTIVE+%5D;%5B+TERMINAL+CONNECTED+%5D;%5B+ACCESS+GRANTED+%E2%9C%93+%5D"/></div>---
+<div align="center"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=30&duration=1500&pause=500&color=00FF41&center=true&vCenter=true&width=650&lines=%E2%98%A0%EF%B8%8FSANZXPLOIT+SYSTEM;ROOT+ACCESS+GRANTED;WELCOME+TO+MY+CYBER+WORLD;SANZXPLOIT+IS+ONLINE..." /><img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:003300,100:00FF41&height=180&section=header&text=SANZXPLOIT&fontSize=55&fontColor=00FF41&animation=twinkling&fontAlignY=35"/><img src="https://readme-typing-svg.herokuapp.com?font=Courier+New&size=17&duration=1200&pause=400&color=00FF41&center=true&width=600&lines=%5B+SYSTEM+INITIALIZING...+%5D;%5B+FIREWALL+ACTIVE+%5D;%5B+TERMINAL+CONNECTED+%5D;%5B+ACCESS+GRANTED+%E2%9C%93+%5D"/></div>---
 
 NAME       : SANHACKER
 TEAM       : SANZXPLOIT
@@ -12,7 +12,7 @@ STATUS     : SYSTEM ONLINE ✓
 root@SANZXPLOIT:~# echo "WELCOME TO MY WORLD"
 WELCOME TO MY WORLD ☠️
 
-☠️ ABOUT ME
+👑 ABOUT ME
 
 class SANZXPLOIT:
     def __init__(self):
